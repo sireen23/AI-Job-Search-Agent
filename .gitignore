@@ -1,0 +1,13 @@
+# Personal information
+context/profile.md
+
+# Local job history
+data/*.json
+
+# Generated reports
+reports/*.md
+reports/weekly/*.md
+
+# Temporary files
+*~
+*.log
